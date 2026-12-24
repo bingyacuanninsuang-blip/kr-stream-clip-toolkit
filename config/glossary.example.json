@@ -1,0 +1,39 @@
+{
+  "_comment": "Copy to config/glossary.json (gitignored) and fill in your target streamers/groups. Do NOT invent unconfirmed Chinese transliterations for fandom names.",
+  "group_name": "ExampleGroup",
+  "fandom_name": "ExampleFans",
+  "members": [
+    {
+      "ko": "스트리머A",
+      "zh": "主播A（已确认通用译名）",
+      "short_zh": "主播A",
+      "gen": "1st",
+      "channel_id_chzzk": "",
+      "soop_id": "",
+      "fandom_ko_keep_original": "팬덤명A",
+      "notes": "Confirm official or community-adopted Chinese name before locking."
+    },
+    {
+      "ko": "스트리머B",
+      "zh": "主播B",
+      "short_zh": "主播B",
+      "gen": "2nd",
+      "channel_id_chzzk": "",
+      "soop_id": "",
+      "fandom_ko_keep_original": "",
+      "notes": "If an official English/romaji fandom name exists, use it consistently."
+    }
+  ],
+  "terms_and_memes": {
+    "치즈": "芝士（CHZZK 打赏货币，1000 치즈 = 1000 韩元）",
+    "도네": "打赏 / TTS 语音",
+    "쌀먹": "恰米（视游戏语境灵活意译）",
+    "정실": "正室",
+    "낯가림": "认生 / 怕生"
+  },
+  "whisper_initial_prompt_terms": [
+    "ExampleGroup",
+    "스트리머A",
+    "스트리머B"
+  ]
+}

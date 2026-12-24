@@ -1,0 +1,69 @@
+{
+  "id": "EXAMPLE_CLIP_ID_01",
+  "title": "示例短标题（简短自然、不公式化）",
+  "raw_video": "./workspace/clips/EXAMPLE_CLIP_ID_01/raw.mp4",
+  "output_video": "./workspace/output/01_EXAMPLE_CLIP_ID_01.mp4",
+  "output_ass": "./workspace/subtitles/01_EXAMPLE_CLIP_ID_01.ass",
+  "output_cover": "./workspace/tmp/covers/EXAMPLE_CLIP_ID_01_cover.jpg",
+  "source_url": "https://chzzk.naver.com/clips/EXAMPLE_CLIP_ID_01",
+  "original_title": "원본 제목",
+  "channel_name": "스트리머A",
+  "channel_name_zh": "主播A",
+  "preset": "landscape_720p",
+  "white_bg": false,
+  "note": "※ 可选左上角开场背景注释（6秒后淡出）",
+  "note_end_sec": 6.0,
+  "extra_events": [
+    {
+      "start": 0.2,
+      "end": 4.8,
+      "style": "DONO",
+      "text": "{\\fad(150,250)}打赏：示例译文（按实际画面坐标调整）"
+    }
+  ],
+  "subtitles": [
+    {
+      "start": 0.4,
+      "end": 3.8,
+      "style": "ZH",
+      "zh": "示例中文台词",
+      "ko": "예시 한국어 대사"
+    },
+    {
+      "start": 3.9,
+      "end": 7.2,
+      "style": "ZH_BIG",
+      "zh": "爆点/吼叫高亮台词！",
+      "ko": "하이라이트 대사!"
+    },
+    {
+      "start": 7.4,
+      "end": 10.5,
+      "style": "ZH_TTS",
+      "zh": "【打赏】TTS 语音吐槽",
+      "ko": "TTS 도네이션 내용"
+    }
+  ],
+  "cover": {
+    "timestamp": 5.0,
+    "top_text": "上行白字短梗",
+    "big_text": "大号黄字爆点",
+    "center_x": 640,
+    "top_y": 468,
+    "big_y": 546,
+    "top_size": 64,
+    "big_size": 100,
+    "stroke_rgb": [44, 18, 22],
+    "vertical_band": null
+  },
+  "tags": [
+    "主播A",
+    "스트리머A",
+    "ExampleGroup",
+    "虚拟主播",
+    "搞笑",
+    "中韩双语",
+    "CHZZK"
+  ],
+  "sample_timestamps": [1.5, 5.0, 8.5]
+}

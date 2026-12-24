@@ -1,0 +1,21 @@
+[
+  {
+    "id": "EXAMPLE_CLIP_ID_01",
+    "file": "./workspace/output/01_example_clip.mp4",
+    "cover": "./workspace/tmp/covers/example_cover.jpg",
+    "ass": "./workspace/subtitles/example.ass",
+    "size": 0,
+    "title": "简短自然、贴合B站语境的标题（不超过80字）",
+    "tags": [
+      "主播中文名",
+      "스트리머A",
+      "ExampleGroup",
+      "虚拟主播",
+      "搞笑",
+      "中韩双语",
+      "CHZZK"
+    ],
+    "desc": "原切片：https://chzzk.naver.com/clips/EXAMPLE_CLIP_ID_01\n原标题：원본 제목（스트리머A / 主播中文名）",
+    "source": "https://chzzk.naver.com/clips/EXAMPLE_CLIP_ID_01"
+  }
+]

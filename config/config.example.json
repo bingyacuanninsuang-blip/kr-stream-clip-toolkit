@@ -1,0 +1,45 @@
+{
+  "paths": {
+    "ffmpeg": "ffmpeg",
+    "ffprobe": "ffprobe",
+    "yt_dlp": "yt-dlp",
+    "biliup": "biliup",
+    "biliup_cookies": "./cookies.json",
+    "whisper_model_dir": "./_models/faster-whisper-large-v3-turbo",
+    "nvidia_site_packages": "",
+    "cover_font": "./_fonts/ZCOOLKuaiLe-Regular.ttf",
+    "verify_font": "./_fonts/NotoSansSC-Bold.ttf",
+    "work_root": "./workspace"
+  },
+  "video": {
+    "encoder": "auto",
+    "x264_preset": "medium",
+    "x264_crf": 19,
+    "audio_codec": "copy",
+    "audio_bitrate": "192k",
+    "vertical_crop": "crop=608:1080:656:0"
+  },
+  "whisper": {
+    "device": "cuda",
+    "compute_type": "float16",
+    "chunk_seconds": 180,
+    "beam_size": 5,
+    "initial_prompt": ""
+  },
+  "bilibili": {
+    "submit_mode": "web",
+    "tid": 27,
+    "copyright": 2,
+    "upload_limit": 3,
+    "interval_seconds": 25,
+    "max_retries": 3,
+    "rate_limit_backoff_seconds": 90
+  },
+  "recording": {
+    "chzzk_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "soop_user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "max_workers": 6,
+    "chunks_per_file": 30,
+    "segment_seconds": 120
+  }
+}

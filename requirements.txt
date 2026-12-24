@@ -1,0 +1,18 @@
+# Core dependencies (HTTP, image covers, audio DSP)
+requests>=2.31.0
+numpy>=1.26.0
+soundfile>=0.12.1
+Pillow>=10.0.0
+
+# Optional: Local GPU speech recognition (faster-whisper)
+# faster-whisper>=1.0.0
+
+# Optional: Multimodal clip analysis & concert segmentation (Gemini Interactions API)
+# google-genai>=1.0.0
+# pydantic>=2.7.0
+
+# External CLI tools (install separately, do NOT commit binaries):
+# - ffmpeg / ffprobe (with libass support)
+# - yt-dlp (recommended for SOOP live/VOD & CHZZK signed VOD manifests)
+# - deno (optional JS runtime for yt-dlp extractors)
+# - biliup (https://github.com/biliup/biliup-rs) for Bilibili uploads
